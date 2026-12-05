@@ -9,8 +9,7 @@ function AppNavigator() {
   const segments = useSegments();
 
   useEffect(() => {
-    const onAuthScreen =
-      segments[0] === "login" || segments[0] === "register";
+    const onAuthScreen = segments[0] === "login" || segments[0] === "register";
 
     if (!isAuthenticated && !onAuthScreen) {
       router.replace("/login");
@@ -23,34 +22,24 @@ function AppNavigator() {
 
   return (
     <Stack>
-      <Stack.Screen
-        name="login"
-        options={{ headerShown: false }}
-      />
+      <Stack.Screen name="login" options={{ headerShown: false }} />
 
-      <Stack.Screen
-        name="register"
-        options={{ title: "Create Account" }}
-      />
+      <Stack.Screen name="register" options={{ title: "Create Account" }} />
 
-      <Stack.Screen
-        name="index"
-        options={{ title: "Sleep Tracker" }}
-      />
+      <Stack.Screen name="index" options={{ title: "Sleep Tracker" }} />
 
-      <Stack.Screen
-        name="sleep-log"
-        options={{ title: "Sleep Log Entry" }}
-      />
+      <Stack.Screen name="sleep-log" options={{ title: "Sleep Log Entry" }} />
 
       <Stack.Screen
         name="sleep-log-list"
         options={{ title: "Sleep Log List" }}
       />
 
+      <Stack.Screen name="statistics" options={{ title: "Sleep Statistics" }} />
+
       <Stack.Screen
-        name="statistics"
-        options={{ title: "Sleep Statistics" }}
+        name="sleep-environment"
+        options={{ title: "Sleep Environment" }}
       />
     </Stack>
   );
