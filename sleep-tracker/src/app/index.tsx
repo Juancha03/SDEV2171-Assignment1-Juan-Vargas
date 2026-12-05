@@ -40,9 +40,13 @@ export default function HomeScreen() {
       </TouchableOpacity>
 
       <TouchableOpacity
-        style={styles.logoutButton}
-        onPress={handleLogout}
+        style={styles.button}
+        onPress={() => router.push("/sleep-environment")}
       >
+        <Text style={styles.buttonText}>Sleep Environment Camera</Text>
+      </TouchableOpacity>
+
+      <TouchableOpacity style={styles.logoutButton} onPress={handleLogout}>
         <Text style={styles.buttonText}>Logout</Text>
       </TouchableOpacity>
     </View>
